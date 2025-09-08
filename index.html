@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div class="container mt-3">
+        <div class="card">
+            <div class="card-header">
+                <h5> <i class="fa-solid fa-calculator"></i> Kalkulator &#10084 </h5>
+            <div class="card-body">
+                <div class="mb-3">
+                    <label for="angkapertama" class="form-label">Angka Pertama</label>
+                    <input type="number" class="form-control" id="angkapertama" placeholder="Masukkan angka pertama">
+                </div>
+                <div class="mb-3">
+                    <label for="angkakedua" class="form-label">Angka Kedua</label>
+                    <input type="number" class="form-control" id="angkakedua" placeholder="Masukkan angka kedua">
+                </div>
+
+                <div class="row text-center">
+                    <div class="col">
+                        <button type="button" class="btn btn-success" onclick="penjumlahan()">
+                            <b>+</b>
+                        </button>
+                        <button type="button" class="btn btn-info" onclick="pengurangan()">
+                            <b>-</b>
+                        </button>
+                        <button type="button" class="btn btn-danger" onclick="perkalian()">
+                            <b>x</b>
+                        </button>
+                        <button type="button" class="btn btn-warning" onclick="pembagian()">
+                            <b>/</b>
+                        </button>
+                    </div>
+                </div>
+                <div class="row text-center mt-3">
+                    <div class="col">
+                        <h2 id="hasil"></h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row text-center mt-1">
+            <div class="col">
+                <small>
+                    Nama: Anissa Syawalini <br>
+                    Nim: 24/544263/SV/25365 <br>
+                    Kelas: B <br>
+                </small>
+            </div>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
+
+        <script>
+            //Ambil nilai dari input
+            var angka1 = document.getElementById("angkapertama");
+            var angka2 = document.getElementById("angkakedua");
+
+            //Fungsi penjumlahan
+            function penjumlahan() {
+                var hasil_tambah = parseFloat(angka1.value) + parseFloat(angka2.value);
+                console.log(hasil_tambah);
+                document.getElementById("hasil").innerHTML = "Hasil: " + hasil_tambah;
+            }
+
+            //Fungsi pengurangan
+            function pengurangan() {
+                var hasil_kurang = parseFloat(angka1.value) - parseFloat(angka2.value);
+                console.log(hasil_kurang);
+                document.getElementById("hasil").innerHTML = "Hasil: " + hasil_kurang;
+            }
+
+            //Fungsi perkalian
+            function perkalian() {
+                var hasil_kali = parseFloat(angka1.value) * parseFloat(angka2.value);
+                console.log(hasil_kali);
+                document.getElementById("hasil").innerHTML = "Hasil: " + hasil_kali;
+            }
+
+            //Fungsi pembagian
+            function pembagian() {
+                var hasil_bagi = parseFloat(angka1.value) / parseFloat(angka2.value);
+                console.log(hasil_bagi);
+                document.getElementById("hasil").innerHTML = "Hasil: " + hasil_bagi;
+            }
+
+
+        </script>
+</body>
+
+</html>

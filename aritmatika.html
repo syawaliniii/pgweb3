@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar JavaScript</title>
+</head>
+<body>
+    <h4 id="hasil_penjumlahan"></h4>
+    <h4 id="hasil_pengurangan"></h4>
+    <h4 id="hasil_perkalian"></h4>
+    <h4 id="hasil_pembagian"></h4>
+
+    <script>
+        // variabel string/teks
+        var nama = "Syawal";
+
+        // variabel number/angka
+        var umur = 20;
+
+        // variabel boolean/true
+        var jomblo = true; 
+
+        //variabel array/daftar
+        var hobi = ["membaca", "menulis", "bermain"];
+
+        var urutan_angka = [1, 2, 3, 4, 5];
+
+        console.log(
+            "Nama: " + nama + 
+            " , Umur: " + umur + 
+            " , Jomblo: " + jomblo + 
+            " , Hobi: " + hobi [2]);
+
+
+        //aritmatika + - * /
+        var angka1 = 10;
+        var angka2 = 5;
+
+        //penjumlahan
+        var jumlah = angka1 + angka2;
+        var hasiljumlah = "Hasil penjumlahan: " + angka1 + " dan " + angka2 + " adalah " + jumlah;
+        console.log(hasiljumlah);
+
+        //menampilkan hasil penjumlahan di halaman web
+        document.getElementById("hasil_penjumlahan").innerHTML = hasiljumlah;
+
+        //pengurangan
+        var kurang = angka1 - angka2;
+        var hasilkurang = "Hasil pengurangan: " + angka1 + " dan " + angka2 + " adalah " + kurang;
+        console.log(hasilkurang);
+
+        //menampilkan hasil pengurangan di halaman web
+        document.getElementById("hasil_pengurangan").innerHTML = hasilkurang;
+
+        //perkalian
+        var kali = angka1 * angka2;
+        var hasilkali = "Hasil perkalian: " + angka1 + " dan " + angka2 + " adalah " + kali;
+        console.log(hasilkali);
+
+        //menampilkan hasil perkalian di halaman web
+        document.getElementById("hasil_perkalian").innerHTML = hasilkali;
+
+        //pembagian
+        var bagi = angka1 / angka2;
+        var hasilbagi = "Hasil pembagian: " + angka1 + " dan " + angka2 + " adalah " + bagi;
+        console.log(hasilbagi);
+
+        //menampilkan hasil pembagian di halaman web
+        document.getElementById("hasil_pembagian").innerHTML = hasilbagi;
+
+    </script>
+</body>
+</html>
